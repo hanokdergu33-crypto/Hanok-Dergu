@@ -1,0 +1,6 @@
+{
+  "name": "የገና ስጦታ እጣ ማውጫ",
+  "description": "ዘመናዊ የገና ስጦታ እጣ ማውጫ እና የቀጥታ አስተናጋጅ ሰሌዳ — Excel/CSV ማስገቢያ፣ OCR፣ የጾታ ተሻጋሪ ማዛመጃ እና የቀጥታ ቁጥር መምረጫ።",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
